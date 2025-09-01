@@ -1,0 +1,17 @@
+<p>student-create works!</p>
+<!-- Without ngModel -->
+<form (submit)="createStudent()">
+  <div>
+    <label for="id">ID:</label>
+    <input type="number" id="id" [(ngModel)]="student.id" name="id" required />
+  </div>
+  <div>
+    <label for="name">Name:</label>
+    <input type="text" id="name" [(ngModel)]="student.name" name="name" required />
+  </div>
+  <div>
+    <label for="email">Email:</label>
+    <input type="email" id="email" [(ngModel)]="student.email" name="email" required />
+  </div>
+  <button type="submit">Create Student</button>
+</form> 
